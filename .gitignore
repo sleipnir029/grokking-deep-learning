@@ -5,6 +5,8 @@ __pycache__/
 
 # C extensions
 *.so
+# pdfs
+*.pdf
 
 # Distribution / packaging
 .Python
